@@ -1,0 +1,10 @@
+experiment_id,chunking_configuration,chunk_size,overlap,embedding_model,k,precision_at_k,hit_rate_at_k,number_of_questions,number_of_successes,notes
+baseline_phase1,"Configuration A (400-800, 12%)",Baseline,12%,Qwen3-Embedding-0.6B,1,0.4,0.4,5,2,Metrics derived from actual retrieval execution
+baseline_phase1,"Configuration A (400-800, 12%)",Baseline,12%,Qwen3-Embedding-0.6B,3,0.2,0.6,5,3,Metrics derived from actual retrieval execution
+baseline_phase1,"Configuration A (400-800, 12%)",Baseline,12%,Qwen3-Embedding-0.6B,5,0.12000000000000002,0.6,5,3,Metrics derived from actual retrieval execution
+small_chunks,"Configuration B (150-300, 15%)",Small,15%,Qwen3-Embedding-0.6B,1,0.4,0.4,5,2,Metrics derived from actual retrieval execution
+small_chunks,"Configuration B (150-300, 15%)",Small,15%,Qwen3-Embedding-0.6B,3,0.26666666666666666,0.8,5,4,Metrics derived from actual retrieval execution
+small_chunks,"Configuration B (150-300, 15%)",Small,15%,Qwen3-Embedding-0.6B,5,0.16,0.8,5,4,Metrics derived from actual retrieval execution
+large_chunks,"Configuration C (800-1500, 10%)",Large,10%,Qwen3-Embedding-0.6B,1,0.4,0.4,5,2,Metrics derived from actual retrieval execution
+large_chunks,"Configuration C (800-1500, 10%)",Large,10%,Qwen3-Embedding-0.6B,3,0.13333333333333333,0.4,5,2,Metrics derived from actual retrieval execution
+large_chunks,"Configuration C (800-1500, 10%)",Large,10%,Qwen3-Embedding-0.6B,5,0.08,0.4,5,2,Metrics derived from actual retrieval execution

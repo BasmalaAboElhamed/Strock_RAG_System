@@ -1,0 +1,7 @@
+embedding_model,k,precision_at_k,hit_rate_at_k,number_of_questions,number_of_successes,experiment_id,notes
+Qwen3-Embedding-0.6B,1,0.0,0.0,5,0,baseline_top_k,Model comparison
+Qwen3-Embedding-0.6B,3,0.0,0.0,5,0,baseline_top_k,Model comparison
+Qwen3-Embedding-0.6B,5,0.0,0.0,5,0,baseline_top_k,Model comparison
+BAAI/bge-small-en-v1.5,1,0.4,0.4,5,2,model_b_top_k,Model comparison
+BAAI/bge-small-en-v1.5,3,0.2,0.6,5,3,model_b_top_k,Model comparison
+BAAI/bge-small-en-v1.5,5,0.12000000000000002,0.6,5,3,model_b_top_k,Model comparison
