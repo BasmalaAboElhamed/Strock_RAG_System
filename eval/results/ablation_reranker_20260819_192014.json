@@ -1,0 +1,855 @@
+{
+  "experiment": "reranker_ablation",
+  "timestamp": "20260819_192014",
+  "benchmark": "./eval/Day4_Starter_Benchmark.csv",
+  "config_reranker_on": {
+    "summary": {
+      "config": "RERANKER ON  [cross-encoder/ms-marco-MiniLM-L-6-v2, top-k=3]",
+      "final_top_k": 3,
+      "candidate_pool": 20,
+      "n_questions": 15,
+      "avg_p1": 0.4,
+      "avg_p3": 0.2444,
+      "avg_p5": 0.1467,
+      "avg_p_fair": 0.2444,
+      "hit1_rate": 0.4,
+      "hit5_rate": 0.7333,
+      "p5_distorted": true,
+      "p5_note": "P@5 computed on only 3 returned chunks. Max per-question = 3/5=0.60. Use avg_p_fair for unbiased comparison."
+    },
+    "per_question": [
+      {
+        "question_id": "Q01",
+        "question": "What is the recommended time window for giving intravenous t",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0019",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0020"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0020",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0021",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0017"
+        ],
+        "n_returned": 3,
+        "top1_hit": true,
+        "hit5": true,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.3333,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 3,
+          "reranker_used": true
+        }
+      },
+      {
+        "question_id": "Q02",
+        "question": "How should blood pressure be managed in a patient having a h",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0017",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0015"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0038",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0015",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0034"
+        ],
+        "n_returned": 3,
+        "top1_hit": false,
+        "hit5": true,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.3333,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 3,
+          "reranker_used": true
+        }
+      },
+      {
+        "question_id": "Q03",
+        "question": "What are the considerations for treating a large core stroke",
+        "expected": [
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0006"
+        ],
+        "retrieved_ids": [
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0016",
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0002",
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0006"
+        ],
+        "n_returned": 3,
+        "top1_hit": false,
+        "hit5": true,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.3333,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 3,
+          "reranker_used": true
+        }
+      },
+      {
+        "question_id": "Q04",
+        "question": "What are the non-modifiable risk factors for stroke?",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0008"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0008",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0009",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0002"
+        ],
+        "n_returned": 3,
+        "top1_hit": true,
+        "hit5": true,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.3333,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 3,
+          "reranker_used": true
+        }
+      },
+      {
+        "question_id": "Q05",
+        "question": "Why is a stroke surveillance system necessary?",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0041"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0042",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0041",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0044"
+        ],
+        "n_returned": 3,
+        "top1_hit": false,
+        "hit5": true,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.3333,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 3,
+          "reranker_used": true
+        }
+      },
+      {
+        "question_id": "Q06",
+        "question": "What are the recommended doses for deep vein thrombosis prop",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0028"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0020",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0027",
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0017"
+        ],
+        "n_returned": 3,
+        "top1_hit": false,
+        "hit5": false,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0,
+        "precision_fair": 0.0,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 3,
+          "reranker_used": true
+        }
+      },
+      {
+        "question_id": "Q07",
+        "question": "How many nurses and doctors are required to staff a six-bed ",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0037"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0037",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0052",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0040"
+        ],
+        "n_returned": 3,
+        "top1_hit": true,
+        "hit5": true,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.3333,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 3,
+          "reranker_used": true
+        }
+      },
+      {
+        "question_id": "Q08",
+        "question": "What are the initial emergency department steps for a patien",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0017"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0018",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0017",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0016"
+        ],
+        "n_returned": 3,
+        "top1_hit": false,
+        "hit5": true,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.3333,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 3,
+          "reranker_used": true
+        }
+      },
+      {
+        "question_id": "Q09",
+        "question": "What should nursing care for a stroke patient focus on?",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0040"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0040",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0035",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0037"
+        ],
+        "n_returned": 3,
+        "top1_hit": true,
+        "hit5": true,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.3333,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 3,
+          "reranker_used": true
+        }
+      },
+      {
+        "question_id": "Q10",
+        "question": "Why does a stroke on the left side of the brain cause right-",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0006"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0007",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0005",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0008"
+        ],
+        "n_returned": 3,
+        "top1_hit": false,
+        "hit5": false,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0,
+        "precision_fair": 0.0,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 3,
+          "reranker_used": true
+        }
+      },
+      {
+        "question_id": "Q11",
+        "question": "What is the maximum total dose of alteplase for thrombolysis",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0020"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0020",
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0014",
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0013"
+        ],
+        "n_returned": 3,
+        "top1_hit": true,
+        "hit5": true,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.3333,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 3,
+          "reranker_used": true
+        }
+      },
+      {
+        "question_id": "Q12",
+        "question": "What blood pressure threshold requires treatment before intr",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0020"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0020",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0021",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0019"
+        ],
+        "n_returned": 3,
+        "top1_hit": true,
+        "hit5": true,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.3333,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 3,
+          "reranker_used": true
+        }
+      },
+      {
+        "question_id": "Q13",
+        "question": "What is the recommended treatment for stroke patients with p",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0050"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0049",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0050",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0026"
+        ],
+        "n_returned": 3,
+        "top1_hit": false,
+        "hit5": true,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.3333,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 3,
+          "reranker_used": true
+        }
+      },
+      {
+        "question_id": "Q14",
+        "question": "What screening test should be performed on acute stroke pati",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0053"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0049",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0048",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0020"
+        ],
+        "n_returned": 3,
+        "top1_hit": false,
+        "hit5": false,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0,
+        "precision_fair": 0.0,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 3,
+          "reranker_used": true
+        }
+      },
+      {
+        "question_id": "Q15",
+        "question": "What are the clinical advantages of tenecteplase compared to",
+        "expected": [
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0003"
+        ],
+        "retrieved_ids": [
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0013",
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0014",
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0002"
+        ],
+        "n_returned": 3,
+        "top1_hit": false,
+        "hit5": false,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0,
+        "precision_fair": 0.0,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 3,
+          "reranker_used": true
+        }
+      }
+    ]
+  },
+  "config_reranker_off": {
+    "summary": {
+      "config": "RERANKER OFF [cosine-distance fallback,           top-k=5]",
+      "final_top_k": 5,
+      "candidate_pool": 20,
+      "n_questions": 15,
+      "avg_p1": 0.7333,
+      "avg_p3": 0.2666,
+      "avg_p5": 0.1867,
+      "avg_p_fair": 0.1867,
+      "hit1_rate": 0.7333,
+      "hit5_rate": 0.8,
+      "p5_distorted": false,
+      "p5_note": "P@5 fair: system returns >= 5 chunks."
+    },
+    "per_question": [
+      {
+        "question_id": "Q01",
+        "question": "What is the recommended time window for giving intravenous t",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0019",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0020"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0019",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0021",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0054",
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0009",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0020"
+        ],
+        "n_returned": 5,
+        "top1_hit": true,
+        "hit5": true,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.4,
+        "precision_fair": 0.4,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 5,
+          "reranker_used": false
+        }
+      },
+      {
+        "question_id": "Q02",
+        "question": "How should blood pressure be managed in a patient having a h",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0017",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0015"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0015",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0027",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0020",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0021",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0017"
+        ],
+        "n_returned": 5,
+        "top1_hit": true,
+        "hit5": true,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.4,
+        "precision_fair": 0.4,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 5,
+          "reranker_used": false
+        }
+      },
+      {
+        "question_id": "Q03",
+        "question": "What are the considerations for treating a large core stroke",
+        "expected": [
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0006"
+        ],
+        "retrieved_ids": [
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0006",
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0016",
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0017",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0019",
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0008"
+        ],
+        "n_returned": 5,
+        "top1_hit": true,
+        "hit5": true,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.2,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 5,
+          "reranker_used": false
+        }
+      },
+      {
+        "question_id": "Q04",
+        "question": "What are the non-modifiable risk factors for stroke?",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0008"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0008",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0009",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0003",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0004",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0026"
+        ],
+        "n_returned": 5,
+        "top1_hit": true,
+        "hit5": true,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.2,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 5,
+          "reranker_used": false
+        }
+      },
+      {
+        "question_id": "Q05",
+        "question": "Why is a stroke surveillance system necessary?",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0041"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0041",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0002",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0042",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0044",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0045"
+        ],
+        "n_returned": 5,
+        "top1_hit": true,
+        "hit5": true,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.2,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 5,
+          "reranker_used": false
+        }
+      },
+      {
+        "question_id": "Q06",
+        "question": "What are the recommended doses for deep vein thrombosis prop",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0028"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0027",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0049",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0020",
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0017",
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0005"
+        ],
+        "n_returned": 5,
+        "top1_hit": false,
+        "hit5": false,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0,
+        "precision_fair": 0.0,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 5,
+          "reranker_used": false
+        }
+      },
+      {
+        "question_id": "Q07",
+        "question": "How many nurses and doctors are required to staff a six-bed ",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0037"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0037",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0040",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0052",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0035",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0034"
+        ],
+        "n_returned": 5,
+        "top1_hit": true,
+        "hit5": true,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.2,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 5,
+          "reranker_used": false
+        }
+      },
+      {
+        "question_id": "Q08",
+        "question": "What are the initial emergency department steps for a patien",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0017"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0017",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0013",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0011",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0038",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0018"
+        ],
+        "n_returned": 5,
+        "top1_hit": true,
+        "hit5": true,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.2,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 5,
+          "reranker_used": false
+        }
+      },
+      {
+        "question_id": "Q09",
+        "question": "What should nursing care for a stroke patient focus on?",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0040"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0040",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0024",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0023",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0037",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0022"
+        ],
+        "n_returned": 5,
+        "top1_hit": true,
+        "hit5": true,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.2,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 5,
+          "reranker_used": false
+        }
+      },
+      {
+        "question_id": "Q10",
+        "question": "Why does a stroke on the left side of the brain cause right-",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0006"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0006",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0007",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0004",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0029",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0009"
+        ],
+        "n_returned": 5,
+        "top1_hit": true,
+        "hit5": true,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.2,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 5,
+          "reranker_used": false
+        }
+      },
+      {
+        "question_id": "Q11",
+        "question": "What is the maximum total dose of alteplase for thrombolysis",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0020"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0020",
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0014",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0019",
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0002",
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0017"
+        ],
+        "n_returned": 5,
+        "top1_hit": true,
+        "hit5": true,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.2,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 5,
+          "reranker_used": false
+        }
+      },
+      {
+        "question_id": "Q12",
+        "question": "What blood pressure threshold requires treatment before intr",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0020"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0020",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0019",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0021",
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0001",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0015"
+        ],
+        "n_returned": 5,
+        "top1_hit": true,
+        "hit5": true,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.2,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 5,
+          "reranker_used": false
+        }
+      },
+      {
+        "question_id": "Q13",
+        "question": "What is the recommended treatment for stroke patients with p",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0050"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0049",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0026",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0050",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0015",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0020"
+        ],
+        "n_returned": 5,
+        "top1_hit": false,
+        "hit5": true,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.3333,
+        "precision_at_5": 0.2,
+        "precision_fair": 0.2,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 5,
+          "reranker_used": false
+        }
+      },
+      {
+        "question_id": "Q14",
+        "question": "What screening test should be performed on acute stroke pati",
+        "expected": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0053"
+        ],
+        "retrieved_ids": [
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0048",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0049",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0010",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0013",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0017"
+        ],
+        "n_returned": 5,
+        "top1_hit": false,
+        "hit5": false,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0,
+        "precision_fair": 0.0,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 5,
+          "reranker_used": false
+        }
+      },
+      {
+        "question_id": "Q15",
+        "question": "What are the clinical advantages of tenecteplase compared to",
+        "expected": [
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0003"
+        ],
+        "retrieved_ids": [
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0014",
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0013",
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0002",
+          "WHO_SEARO_2020_INTEGRATING_STROKE_chunk_0020",
+          "IJS_CAMPBELL_2024_HYPERACUTE_chunk_0017"
+        ],
+        "n_returned": 5,
+        "top1_hit": false,
+        "hit5": false,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0,
+        "precision_fair": 0.0,
+        "retrieval_stats": {
+          "dense_candidates": 20,
+          "bm25_candidates": 20,
+          "merged_candidates": 20,
+          "final_top_k": 5,
+          "reranker_used": false
+        }
+      }
+    ]
+  }
+}

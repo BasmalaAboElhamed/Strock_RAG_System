@@ -1,0 +1,7 @@
+embedding_model,k,precision_at_k,hit_rate_at_k,recall_at_k,mrr,number_of_questions,number_of_successes,experiment_id,notes
+Qwen3-Embedding-0.6B,1,0.9,0.9,0.8,0.9,10,9,baseline_top_k,Model comparison (corrected multi-chunk ground truth)
+Qwen3-Embedding-0.6B,3,0.3,0.9,0.8,0.9,10,9,baseline_top_k,Model comparison (corrected multi-chunk ground truth)
+Qwen3-Embedding-0.6B,5,0.21999999999999997,0.9,0.9,0.9,10,9,baseline_top_k,Model comparison (corrected multi-chunk ground truth)
+BAAI/bge-small-en-v1.5,1,0.6,0.6,0.55,0.6833333333333333,10,6,model_b_top_k,Model comparison (corrected multi-chunk ground truth)
+BAAI/bge-small-en-v1.5,3,0.3,0.8,0.75,0.6833333333333333,10,8,model_b_top_k,Model comparison (corrected multi-chunk ground truth)
+BAAI/bge-small-en-v1.5,5,0.18,0.8,0.75,0.6833333333333333,10,8,model_b_top_k,Model comparison (corrected multi-chunk ground truth)

@@ -1,0 +1,42 @@
+{
+  "sources": [
+    {
+      "document_id": "WHO_SEARO_2020_INTEGRATING_STROKE",
+      "document_name": "Integrating stroke services in health-care systems: A practical approach",
+      "source_organization": "World Health Organization - Regional Office for South-East Asia",
+      "publication_year": 2020,
+      "source_type": "guideline",
+      "isbn": "978-92-9022-813-4",
+      "license": "CC BY-NC-SA 3.0 IGO",
+      "legal_usability_confirmed": true,
+      "legal_usability_note": "Open access under Creative Commons Attribution-NonCommercial-ShareAlike 3.0 IGO. Non-commercial reuse with attribution is explicitly permitted by the copyright holder. Suitable for a non-commercial academic/hackathon clinical decision-support prototype.",
+      "file_name": "who1_integrating_stroke_services_2020.pdf",
+      "approved": true,
+      "notes": "Primary guideline source. Note: file is dated 2020 in the document itself, referred to as 'WHO 2025 material' in the original project brief; treated here as the actual WHO 2020 publication supplied by the user."
+    },
+    {
+      "document_id": "IJS_CAMPBELL_2024_HYPERACUTE",
+      "document_name": "Hyperacute ischemic stroke care\u2014Current treatment and future directions",
+      "source_organization": "International Journal of Stroke / World Stroke Organization (Sage)",
+      "publication_year": 2024,
+      "source_type": "peer_reviewed_leading_opinion",
+      "doi": "10.1177/17474930241267353",
+      "license": "CC BY-NC 4.0 (Sage open-access reuse guidelines)",
+      "legal_usability_confirmed": true,
+      "legal_usability_note": "Published as an open 'Leading Opinion' article by the World Stroke Organization under Sage's open article reuse guidelines. Non-commercial reuse with attribution permitted. Suitable for this non-commercial prototype.",
+      "file_name": "paper1_hyperacute_stroke_care_2024.pdf",
+      "approved": true,
+      "notes": "Supporting peer-reviewed research source, used in place of PMC11298121 (which was referenced in the original project brief but was not among the files actually supplied). Substituted 1:1 as the 'supporting research paper' slot until/unless PMC11298121 is uploaded."
+    }
+  ],
+  "excluded_or_pending_sources": [
+    {
+      "document_id": "PMC11298121",
+      "reason": "Referenced in the original project description as a supporting NCBI/PMC source, but the PDF was not included in the uploaded files for this phase. Do not fabricate content for this source. Add it in a future ingestion run when supplied."
+    }
+  ],
+  "policy": {
+    "rule": "Only documents listed under 'sources' with approved: true are ingested into the knowledge base. No other source is silently introduced.",
+    "traceability_rule": "Every chunk stored in the vector database must carry document_id, document_name, section_title, page_number, and chunk_id so that any clinical claim can be traced back to its origin."
+  }
+}

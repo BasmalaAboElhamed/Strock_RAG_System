@@ -1,0 +1,11 @@
+{
+  "metric": "cosine_distance",
+  "calibrated_similarity_threshold": 0.65,
+  "calibrated_distance_threshold": 0.35,
+  "starting_reference_range": [
+    0.65,
+    0.75
+  ],
+  "calibration_rationale": "Empirical analysis of Day 2 retrieval_results.csv: Ground-truth relevant chunks exhibited a mean cosine distance of 0.2875 (similarity 0.7125) and median 0.2826 (similarity 0.7174). Setting similarity threshold to 0.650 (distance <= 0.350) filters out low-confidence distractors (mean distance 0.3710) while admitting valid guideline answers.",
+  "calibration_source": "Day 2 retrieval_results.csv (N=90 chunks across 10 queries)"
+}

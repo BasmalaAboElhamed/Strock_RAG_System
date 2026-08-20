@@ -1,0 +1,42 @@
+[
+  {
+    "qid": "Q1",
+    "question": "What is the recommended time window for giving intravenous thrombolysis after st",
+    "decision": "REFUSED",
+    "action": "REFUSED_CP3B (FAITHFULNESS_BELOW_TARGET)",
+    "faithfulness": 0.5,
+    "citations_ok": true,
+    "coverage": "1/2",
+    "elapsed_s": 33.2
+  },
+  {
+    "qid": "Q4",
+    "question": "What are the non-modifiable risk factors for stroke?",
+    "decision": "APPROVED",
+    "action": "PASSED_ALL_CHECKPOINTS (APPROVED)",
+    "faithfulness": 1.0,
+    "citations_ok": true,
+    "coverage": "1/1",
+    "elapsed_s": 21.0
+  },
+  {
+    "qid": "Q5",
+    "question": "Why is a stroke surveillance system necessary?",
+    "decision": "REFUSED",
+    "action": "REFUSED_BY_LLM (INSUFFICIENT_EVIDENCE)",
+    "faithfulness": null,
+    "citations_ok": null,
+    "coverage": "1/1",
+    "elapsed_s": 9.0
+  },
+  {
+    "qid": "Q8",
+    "question": "What are the initial emergency department steps for a patient with suspected str",
+    "decision": "REFUSED",
+    "action": "REFUSED_CP3B (FAITHFULNESS_BELOW_TARGET)",
+    "faithfulness": 0.5,
+    "citations_ok": true,
+    "coverage": "1/1",
+    "elapsed_s": 28.1
+  }
+]

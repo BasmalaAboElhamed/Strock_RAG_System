@@ -1,0 +1,42 @@
+[
+  {
+    "qid": "Q1",
+    "question": "What is the recommended time window for giving intravenous thrombolysis after st",
+    "decision": "APPROVED",
+    "action": "PASSED_ALL_CHECKPOINTS (APPROVED)",
+    "faithfulness": 1.0,
+    "citations_ok": true,
+    "coverage": "1/2",
+    "elapsed_s": 64.8
+  },
+  {
+    "qid": "Q2",
+    "question": "How should blood pressure be managed in a patient having a hemorrhagic stroke?",
+    "decision": "APPROVED",
+    "action": "PASSED_ALL_CHECKPOINTS (APPROVED)",
+    "faithfulness": 1.0,
+    "citations_ok": true,
+    "coverage": "1/2",
+    "elapsed_s": 4.8
+  },
+  {
+    "qid": "Q6",
+    "question": "What are the recommended doses for deep vein thrombosis prophylaxis in stroke pa",
+    "decision": "APPROVED",
+    "action": "PASSED_ALL_CHECKPOINTS (APPROVED)",
+    "faithfulness": 1.0,
+    "citations_ok": true,
+    "coverage": "0/1",
+    "elapsed_s": 13.7
+  },
+  {
+    "qid": "Q7",
+    "question": "How many nurses and doctors are required to staff a six-bed stroke unit?",
+    "decision": "APPROVED",
+    "action": "PASSED_ALL_CHECKPOINTS (APPROVED)",
+    "faithfulness": 1.0,
+    "citations_ok": true,
+    "coverage": "1/1",
+    "elapsed_s": 8.7
+  }
+]
